@@ -13,10 +13,18 @@ This is a step-by-step guide on how to install Rainmeter along with Core.
 
 🥳 Now you've got Core successfully installed on your desktop! You can open Core again by searching in Windows Search
 
-## UI overview
-![core UI](https://i.ibb.co/jydX7S8/Home-Normal.png) 
+
 
 ## Core configuration
 - Head over to Core's setting panel from the `Settings` button on the top left on the home page
 
-### General - Your mom
+### General settings
+- **Version control**, check for updates and install them here!
+- **Check for Core updates in the background**, enable this to have Core notify you when there is an update available.
+- **Check for module updates on startup**, enable this to have Core check if there are newer versions of the modules that you've installed.
+- **Add shortcuts**, add `JaxCore.lnk` to either the programs folder or on the desktop
+- **Web installation**, enable this to be able to install skins from [JaxCore's website](https://jax-core.github.io/)
+
+### Appearance and addons
+- **Core appearance preset** change between 6 different color schemes.
+- **Addons list** a list of other dependencies required for parts of some modules
