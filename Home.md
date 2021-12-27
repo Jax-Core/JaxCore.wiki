@@ -4,8 +4,6 @@
 ## Installation
 This is a step-by-step guide on how to install Rainmeter along with Core.
 
-ℹ️ Win11 users, you can quickly install Rainmeter simply by entering `winget install rainmeter` in your command line.
-
 1. Download Rainmeter from the [official website](https://www.rainmeter.net/)
 2. Run the installer
 3. After a successful installation, you should be greeted with different elements on your screen. Simply remove them by right clicking them and select `unload`.
