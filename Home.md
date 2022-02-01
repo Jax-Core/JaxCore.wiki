@@ -1,1 +1,1 @@
-# JaxCore documentation and wiki [on Gitbook](https://app.gitbook.com/s/82QrygNGF2pKnSyjrhkS/~/changes/ISRCGdQkOFzOU0ErZFJw/using-jaxcore/user-interface-and-window)
+# JaxCore documentation and wiki [on Gitbook](https://jaxcore.gitbook.io/core/)
